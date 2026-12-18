@@ -1,0 +1,102 @@
+{
+  "evaluation_spec_sha256": "e50a5abbfb3eeb91bfc89a2ab2efd5cc7993d9178cc9c6c64fef343ac0201688",
+  "spec": {
+    "protocol_version": "02C_locked_evaluation_v1",
+    "baseline_02a_sha256": "c34f47a36798cf17cf3ed2ff3e4025610ef8c755530ee4abc422e159401625a5",
+    "baseline_02b_sha256": "d0aece20ca203e83385d91a8d8e5144e93aef571eccaa0ef175bdb695e80ad1f",
+    "plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+    "training_protocol_sha256": "cce693d8fe40ee897c72f3eaa7ffdad696dd4ef2b9421005094c131a0649b278",
+    "selected_baseline": "efficientnet_b0",
+    "baselines": [
+      "custom_cnn",
+      "resnet18",
+      "densenet121",
+      "efficientnet_b0",
+      "mobilenet_v3_large"
+    ],
+    "seeds": [
+      20261217,
+      20261218,
+      20261219
+    ],
+    "labels": {
+      "negative/benign": 0,
+      "abnormal": 1
+    },
+    "classification_threshold": 0.5,
+    "splits": {
+      "internal_test": {
+        "dataset": "SIPaKMeD",
+        "cells": 460,
+        "groups": 108
+      },
+      "external_herlev": {
+        "dataset": "Herlev",
+        "cells": 881,
+        "groups": 521
+      }
+    },
+    "primary_endpoint": "external_herlev mean(seed macro_f1) proposed minus EfficientNet-B0; raw probabilities threshold 0.5",
+    "secondary_endpoint": "internal_test analogous comparison; other baselines and metrics exploratory/descriptive",
+    "metrics": [
+      "accuracy",
+      "macro_f1",
+      "abnormal_f1",
+      "sensitivity",
+      "specificity",
+      "precision",
+      "balanced_accuracy",
+      "roc_auc",
+      "average_precision",
+      "confusion_matrix",
+      "brier",
+      "unweighted_nll",
+      "positive_probability_ece_15",
+      "aurc",
+      "retained_risk",
+      "coverage",
+      "class_coverage"
+    ],
+    "seed_summary": "arithmetic mean and sample SD across the three pre-specified seeds, no treating seeds as independent patients",
+    "bootstrap": {
+      "unit": "final_leakage_component",
+      "draws": 2000,
+      "seed": 20261220,
+      "method": "paired uniform group resampling with replacement within domain; resample all cells in selected group",
+      "same_draws_across_models_and_seeds": true,
+      "aggregate": "mean per-seed metric within draw; paired difference proposed minus baseline",
+      "interval": "2.5 and 97.5 percentiles; discard degenerate-class draws and count; flag <1900 valid draws",
+      "interpretation": "conditional on observed connected groups and fixed trained models, not patient-level or training-split uncertainty"
+    },
+    "calibration": {
+      "method": "scalar temperature scaling on logit difference (class 1 minus class 0)",
+      "fit_split": "validation",
+      "fit_domain": "SIPaKMeD",
+      "fit_rows": 460,
+      "objective": "unweighted NLL",
+      "temperature_min": 0.05,
+      "temperature_max": 20.0,
+      "optimizer": "scipy bounded minimization in log T; xatol 1e-10; compare boundaries and T=1",
+      "ece_bins": 15,
+      "ece_definition": "positive class probability, equal width bins, absolute mean p minus fraction abnormal, weighted by bin size",
+      "nll_clip": 1e-12,
+      "external_recalibration": false
+    },
+    "selective": {
+      "score": "max(calibrated p,1-calibrated p)",
+      "nominal_validation_coverages": [
+        0.9,
+        0.8
+      ],
+      "threshold_rule": "k=ceil(c*N), kth descending confidence; keep equal-confidence ties",
+      "test_rule": "apply frozen thresholds unchanged; report realized coverage, selective error, class coverage and deferred abnormal counts",
+      "risk_coverage": "at equal-confidence blocks; right endpoint step area sum(delta coverage * retained risk)"
+    },
+    "release_gate": "No held-out access until proposed architecture, training, model selection, calibration, decision policy and ablations are frozen and baseline preflight complete",
+    "current_notebook_heldout_access": "prohibited",
+    "patient_independence_established": false,
+    "cric_pending": true,
+    "morphology_pending": true,
+    "decision_provenance": "AI-assisted protocol choices delegated by researcher; no independent human review or ethics approval claimed"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+  "baseline_sha256": "7585db60a37875b7509e3370318a2000ec87b90056dd1528cd62cd799867daac",
+  "config": {
+    "algorithm": "deterministic_group_joint_stratification_v1",
+    "seed": 20261217,
+    "ratios": {
+      "train": 0.7,
+      "validation": 0.15,
+      "internal_test": 0.15
+    },
+    "size": 224,
+    "color": "RGB",
+    "resample": "LANCZOS",
+    "rounding": "nearest_half_up",
+    "padding_rgb": [
+      0,
+      0,
+      0
+    ],
+    "alignment": "center_floor_left_top",
+    "normalization": "train_only_padded_RGB_div255_population",
+    "target": "negative_benign_vs_abnormal_cytology_benchmark",
+    "pillow_version": "13.0.0"
+  },
+  "candidate_rows": 3928,
+  "candidate_groups": 1259
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "archive": "MorphoTrust_01C_R4_20261217T005545582490Z.zip",
+    "sha256": "b7dfd07915f4a947285ffbda5f35a61c4fb2a0b426838efcb855080141f789ca",
+    "bytes": 6577967,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 35,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "01C-R4"
+  },
+  {
+    "archive": "MorphoTrust_01C_R5_20261217T012711242601Z.zip",
+    "sha256": "681bf04516716c151b24449235b00b39d19fbbd7ab77c96d5724c163c9443f2b",
+    "bytes": 7345483,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 28,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "01C-R5"
+  },
+  {
+    "archive": "MorphoTrust_01C_R5_Final_Review_20261217T014802684432Z.zip",
+    "sha256": "7585db60a37875b7509e3370318a2000ec87b90056dd1528cd62cd799867daac",
+    "bytes": 8550634,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 29,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "01C-R5-Reviewer-Finalization"
+  },
+  {
+    "archive": "MorphoTrust_02A_20261217T023216798262Z.zip",
+    "sha256": "c34f47a36798cf17cf3ed2ff3e4025610ef8c755530ee4abc422e159401625a5",
+    "bytes": 11157011,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 29,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "02A_Preprocessing_and_Leakage_Aware_Splits"
+  },
+  {
+    "archive": "MorphoTrust_02B_20261217T114235711318Z.zip",
+    "sha256": "d0aece20ca203e83385d91a8d8e5144e93aef571eccaa0ef175bdb695e80ad1f",
+    "bytes": 3180808,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 21,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "02B_Baseline_Training"
+  },
+  {
+    "archive": "MorphoTrust_02C_20261217T120502102418Z.zip",
+    "sha256": "0efa0d3d4d59e8186400b56bf890649e1818b7fd80a2466892f80675e22b482f",
+    "bytes": 2340003,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 21,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "02C_Locked_Evaluation_Protocol"
+  },
+  {
+    "archive": "MorphoTrust_03A_20261217T123210242654Z.zip",
+    "sha256": "63b6d900ecb2e0608cf8c304839870e7c09270ab3d70d44a780eb7d24eb06f5c",
+    "bytes": 2684872,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 23,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "03A_Proposed_Architecture_and_Methodological_Freeze"
+  },
+  {
+    "archive": "MorphoTrust_03B_20261217T150902707755Z.zip",
+    "sha256": "6447987b73b6e44f1c04b5a2ad4124af0e59cc08bd64e8b1590789b3751e54f8",
+    "bytes": 4769664,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 34,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "03B"
+  },
+  {
+    "archive": "MorphoTrust_03B_20261217T170212576870Z.zip",
+    "sha256": "b48689e57e73a6b085343a23e4e05ec0921bab4f5dc6822adf975cce00b71f6a",
+    "bytes": 4821230,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 34,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "03B"
+  },
+  {
+    "archive": "MorphoTrust_04_20261217T171515201695Z.zip",
+    "sha256": "bf230f79c629d0c6ccb29730455827a559afd35fad09eee71fab63c847f40bfb",
+    "bytes": 7549794,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 52,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "04"
+  },
+  {
+    "archive": "MorphoTrust_05_20261218T011349013443Z.zip",
+    "sha256": "c15b7df005cc8124d26b2ace479603dbc91be43da51902a892ed615787c61f0b",
+    "bytes": 12613807,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 74,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "05"
+  },
+  {
+    "archive": "MorphoTrust_R3_20261215T131746021863Z.zip",
+    "sha256": "6567634675d1fe460c439ee3b0825fc1ee99ccd32302edc3c4ac77e10f747d61",
+    "bytes": 42020376,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 36,
+    "ledger_name": "checksums_r3.json",
+    "included_in_public_repository": false
+  },
+  {
+    "archive": "MorphoTrust_01C_R3_20261216T175241627801Z.zip",
+    "sha256": "5fafbf7602946f8e86dbe4399f442c4314ef4550bb016e8dd992ff84c4d1fdbf",
+    "bytes": 56234331,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 37,
+    "ledger_name": "audit/checksums.json",
+    "included_in_public_repository": false,
+    "phase": "01C-R3"
+  },
+  {
+    "archive": "MorphoTrust_06_20261218T012705613645Z.zip",
+    "sha256": "790d93efee46dc8ff6b6810970dc1a0664a560cb4c4e95f70f42b1420cbe0837",
+    "bytes": 12594151,
+    "zip_crc_verified": true,
+    "ledger_entries_verified_here": 109,
+    "ledger_name": "checksums.json",
+    "included_in_public_repository": false,
+    "phase": "06"
+  }
+]

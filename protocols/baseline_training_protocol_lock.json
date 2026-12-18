@@ -1,0 +1,70 @@
+{
+  "protocol_sha256": "cce693d8fe40ee897c72f3eaa7ffdad696dd4ef2b9421005094c131a0649b278",
+  "config": {
+    "phase": "02B",
+    "baseline_sha256": "c34f47a36798cf17cf3ed2ff3e4025610ef8c755530ee4abc422e159401625a5",
+    "plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+    "models": [
+      "custom_cnn",
+      "resnet18",
+      "densenet121",
+      "efficientnet_b0",
+      "mobilenet_v3_large"
+    ],
+    "seeds": [
+      20261217,
+      20261218,
+      20261219
+    ],
+    "max_epochs": 20,
+    "patience": 5,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "loss": "weighted_cross_entropy",
+    "class_weights": [
+      0.9043367346938775,
+      1.1182965299684542
+    ],
+    "labels": {
+      "negative/benign": 0,
+      "abnormal": 1
+    },
+    "threshold": 0.5,
+    "normalization_mean": [
+      0.44763608847684383,
+      0.43067931899190487,
+      0.5087993457255428
+    ],
+    "normalization_std": [
+      0.28344634296388155,
+      0.2747151642717048,
+      0.3090298768909282
+    ],
+    "augmentation": "train only: horizontal/vertical flip p=.5, rotation uniform +/-10 degrees, fill RGB 0, bilinear",
+    "scheduler": "none",
+    "model_selection": "validation macro-F1 descending then loss ascending; architecture mean macro-F1 then mean loss then name",
+    "precision": "FP32",
+    "determinism": "torch deterministic algorithms enabled, cudnn benchmark false, TF32 disabled",
+    "test_evaluation": "prohibited",
+    "trainable_backbones": true,
+    "num_workers": 2,
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "pretrained": {
+      "custom_cnn": "",
+      "resnet18": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "densenet121": "a639ec97d7c33b07ae66f0b5fb7d0192f95a3b11b7576c66c0126c2a727c4395",
+      "efficientnet_b0": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+      "mobilenet_v3_large": "8738ca797c879b547d18bbd15da5736ff2557b2036a9af72225393ca61759a04"
+    },
+    "pretrained_enums": {
+      "custom_cnn": "",
+      "resnet18": "ResNet18_Weights.IMAGENET1K_V1",
+      "densenet121": "DenseNet121_Weights.IMAGENET1K_V1",
+      "efficientnet_b0": "EfficientNet_B0_Weights.IMAGENET1K_V1",
+      "mobilenet_v3_large": "MobileNet_V3_Large_Weights.IMAGENET1K_V1"
+    }
+  }
+}

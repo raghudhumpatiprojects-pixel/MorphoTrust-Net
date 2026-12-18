@@ -1,0 +1,7 @@
+{
+  "archive": "MorphoTrust_06_20261218T012705613645Z.zip",
+  "sha256": "790d93efee46dc8ff6b6810970dc1a0664a560cb4c4e95f70f42b1420cbe0837",
+  "output_checksum_entries_verified": 109,
+  "phase06_inherited_checksums_verified": 419,
+  "scope": "Public files selected by explicit allowlist; excluded source archive remains private."
+}

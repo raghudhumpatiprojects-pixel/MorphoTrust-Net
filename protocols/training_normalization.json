@@ -1,0 +1,62 @@
+{
+  "available": true,
+  "statistics": {
+    "fit_split": "train",
+    "fit_domain": "SIPaKMeD",
+    "training_images": 2127,
+    "pixels_per_channel": 106724352,
+    "includes_padding": true,
+    "pixel_scale": "uint8/255",
+    "channel_order": [
+      "R",
+      "G",
+      "B"
+    ],
+    "population_mean": [
+      0.44763608847684383,
+      0.43067931899190487,
+      0.5087993457255428
+    ],
+    "population_std": [
+      0.28344634296388155,
+      0.2747151642717048,
+      0.3090298768909282
+    ],
+    "sum": [
+      47773671.47450583,
+      45963971.23921234,
+      54301280.470582515
+    ],
+    "sum_sq": [
+      29959649.105788782,
+      27850050.210471906,
+      37820574.473816074
+    ],
+    "plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+    "baseline_sha256": "7585db60a37875b7509e3370318a2000ec87b90056dd1528cd62cd799867daac",
+    "preprocessing_config": {
+      "algorithm": "deterministic_group_joint_stratification_v1",
+      "seed": 20261217,
+      "ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "internal_test": 0.15
+      },
+      "size": 224,
+      "color": "RGB",
+      "resample": "LANCZOS",
+      "rounding": "nearest_half_up",
+      "padding_rgb": [
+        0,
+        0,
+        0
+      ],
+      "alignment": "center_floor_left_top",
+      "normalization": "train_only_padded_RGB_div255_population",
+      "target": "negative_benign_vs_abnormal_cytology_benchmark",
+      "pillow_version": "13.0.0"
+    },
+    "fit_dataset_ids_sha256": "b50f26c291d68254694f500614dd09df59e33c9d0cad8ab6d2ae228cbc66d743"
+  },
+  "note": "No held-out data used; if null, no fallback statistics are provided."
+}

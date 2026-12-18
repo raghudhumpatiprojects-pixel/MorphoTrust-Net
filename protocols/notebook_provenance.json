@@ -1,0 +1,186 @@
+[
+  {
+    "path": "notebooks/01A-literature/MorphoTrust_Net_Phase01A_Literature_Audit.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01A_Literature_Audit(1).ipynb",
+    "original_sha256": "7995b0491607db34e0f0af5dcdef2b982553c0534ff9e3d8cde6df10375c3d9c",
+    "public_sha256": "be4fba9b47c868964ec98db634e93853fa924bd8c928f941d8c5c2edc8060621",
+    "code_cells": 4,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01A-literature/MorphoTrust_Net_Phase01A_R1.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01A_R1(1).ipynb",
+    "original_sha256": "0b4d373ad81123e5cc06fb8388d35d784e5c9ac5404486afb322de9ee097c96c",
+    "public_sha256": "e476c6f0cfe68d410f2a4b79c9c81c4f91248542042ad4b1021a7f5e8703a6ae",
+    "code_cells": 6,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01A-literature/MorphoTrust_Net_Phase01A_R2.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01A_R2.ipynb",
+    "original_sha256": "4115a6cee7ef388eb551ecad5ca4ed6d135c6d7d472dd13cccfd2563f45da14c",
+    "public_sha256": "b32bc3a20c9cfbde0232bbb4e0717f792776bdb7533239c3d13117fb22747752",
+    "code_cells": 3,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01A-literature/MorphoTrust_Net_Phase01A_R2_Optimized.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01A_R2_Optimized(1).ipynb",
+    "original_sha256": "d3d9c37c35b6c871df2c4a4293f8609f8045bfbd511d57b0931695d279246c92",
+    "public_sha256": "44a67320e4c9e8421dab727ce9d6b00ad3483b0eb60f070b3576d9da92e74433",
+    "code_cells": 3,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01A-literature/MorphoTrust_Net_Phase01A_R3.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01A_R3(1).ipynb",
+    "original_sha256": "1930dde4cd7b50498d24b41738442cf0f8576c10ba443065bacaacd55e9051fa",
+    "public_sha256": "691f843b278a9fc68882d442814f020b085e19e4894425655ff79baca776cc64",
+    "code_cells": 5,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01B-acquisition/MorphoTrust_Net_Phase01B_Dataset_Acquisition.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01B_Dataset_Acquisition(1).ipynb",
+    "original_sha256": "2e4030b35b68d080b5daf1aaa613ec198814af1c2dc35018e09ea08040e7eb23",
+    "public_sha256": "e72e1399a21bd493e000608eea099208b8315553c01153156ac3ea69d2121bff",
+    "code_cells": 6,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01B-acquisition/MorphoTrust_Net_Phase01B_R1.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01B_R1.ipynb",
+    "original_sha256": "d3c4d05573169d72a9b0bffa95b087bbbf62aa2f7bfa5c6dcee0ce039a8c1b36",
+    "public_sha256": "154a563efafc85289b630d81dc93c5a6d8b9625d7042b546413c22e2c685c423",
+    "code_cells": 10,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_Integrity_and_Morphology.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_Integrity_and_Morphology.ipynb",
+    "original_sha256": "9512e1f372c2c89b24fb548aa245e1afb7a726634722aa46420d06c250b91a21",
+    "public_sha256": "8c9d9c2c15e50e066620f0644006bdbd2a40d16a147ca0f16c1e8e3ee07f67e3",
+    "code_cells": 5,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_R1_Morphology_Validation.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_R1_Morphology_Validation.ipynb",
+    "original_sha256": "ebc2d888dd511452da7de2b0a22f869a5656c5fde86c2a99edb2e58e746867dc",
+    "public_sha256": "2c131283f26f53fd54ba57dae2da5a205b35fc3eef941b9ae8ae88edd091948a",
+    "code_cells": 7,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_R2_1_Cric_Schema_Fix.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_R2_1_Cric_Schema_Fix.ipynb",
+    "original_sha256": "2a1aea14ab3705942720d1a7673f38060db72a083a18a3d8eeee86f4da89ca73",
+    "public_sha256": "7c32f7c5a01422e3a8ccdc4cc641e27f5ed859a6571f12cabb80c76ab0ad8da7",
+    "code_cells": 6,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_R2_Final_Morphology_Validation.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_R2_Final_Morphology_Validation.ipynb",
+    "original_sha256": "bd84b3093cef304eee99d66e1462a6cbba4803dd2d1be79c9d6bdb3b032232da",
+    "public_sha256": "08287682ddf9369798b17ad53482da4ace4c620ab55c7b776e56a870cd5e56b6",
+    "code_cells": 6,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_R4_Evidence_Based_Morphology.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_R4_Evidence_Based_Morphology.ipynb",
+    "original_sha256": "f5267ba9bd276811383f7559a8fa88bd838171697aefa9a0b0f3800a31235f56",
+    "public_sha256": "8d42b3edab98e93d472fb5268e0be13730095d4e58e77ca6872af6b305e86cf9",
+    "code_cells": 14,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_R5_Reviewer_Finalization.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_R5_Reviewer_Finalization.ipynb",
+    "original_sha256": "f6176b5452e43c1d7809af9842325656183bc82834be6dd01830e3cf7886638a",
+    "public_sha256": "e0cad13fa27e7a400a30dc56953685a5efd4925d2bc254f9d2c64972e4563914",
+    "code_cells": 10,
+    "disposition": "privacy-preserving release adaptation: exact original private authorization receipt required; not a substitute or new approval"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_R5_Targeted_Evidence_and_Approval.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_R5_Targeted_Evidence_and_Approval.ipynb",
+    "original_sha256": "91d0576a1e13b535ea2b9b7c83cc43b042108f16ff3bdc40cb8959c3be52fb8a",
+    "public_sha256": "1a3aa1a12ce1c2d9ce43b9630a0369a1d37cb2e8fed4dd6faf87d1ae259e0e5e",
+    "code_cells": 10,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/02-development/MorphoTrust_Net_Phase02A_Preprocessing_and_Leakage_Aware_Splits.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase02A_Preprocessing_and_Leakage_Aware_Splits.ipynb",
+    "original_sha256": "58d00e431dea43ba2634786c9e1f8dbf8dc1bdf18cd538cf4dfc1435c419d425",
+    "public_sha256": "8dba8ddf25990893cfc79dc044fbea03c309d6281da69cef6a2ac89233f21bac",
+    "code_cells": 9,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/02-development/MorphoTrust_Net_Phase02B_Baseline_Training.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase02B_Baseline_Training.ipynb",
+    "original_sha256": "ca26ace0aec377aa76f947823a70ce470537ce8e78867781c03f71902a5b2446",
+    "public_sha256": "553d58943c1680136bdb91fec6a5c3fe7fcb199c6aa5882f999a8a2616c7a2a9",
+    "code_cells": 8,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/02-development/MorphoTrust_Net_Phase02C_Locked_Evaluation.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase02C_Locked_Evaluation.ipynb",
+    "original_sha256": "0d2d6da25cfd5a863e20833ee394f1a956b0ffd5e764386cd264c92aa70f102d",
+    "public_sha256": "2ecbfd45c2e7ed591d89d1ab14725ab59fad93ce25f1b1165006165c92111705",
+    "code_cells": 7,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/03-model/MorphoTrust_Net_Phase03A_Proposed_Architecture_and_Methodological_Freeze.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase03A_Proposed_Architecture_and_Methodological_Freeze.ipynb",
+    "original_sha256": "21ca7f9c9d7f61af6f9446e8f57eda4e8783815bfa9abb01f6f188dbad4ce1aa",
+    "public_sha256": "8f0bf1a2e5c5c1e1e0863cf5f6e9af703bb1bd1ec240d14b8431f712a7546b0f",
+    "code_cells": 8,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/03-model/MorphoTrust_Net_Phase03B_Proposed_Model_Training_and_Ablation.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase03B_Proposed_Model_Training_and_Ablation.ipynb",
+    "original_sha256": "ffffc8a8188f7a77a48c1904c757e885c6ac14fad13673ca8c3027156c00c053",
+    "public_sha256": "142cd2ec916f3e68f344fae05548d2384144437fb2214e836c93362684aaac74",
+    "code_cells": 8,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/04-calibration/MorphoTrust_Net_Phase04_Uncertainty_Calibration_and_Selective_Decision_Making.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase04_Uncertainty_Calibration_and_Selective_Decision_Making.ipynb",
+    "original_sha256": "c105624168d328ec44c8414c95016b0c1e0136a70bdaac8531cbb800c4178437",
+    "public_sha256": "97f03a9e2c9b60a097ef3139364b383c5534e708078c1d4306a2c22223e9745c",
+    "code_cells": 9,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/05-evaluation/MorphoTrust_Net_Phase05_Locked_Internal_and_External_Evaluation.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase05_Locked_Internal_and_External_Evaluation.ipynb",
+    "original_sha256": "fc675973d05a8ecfacf43ddba59ca7edcb2a25a2338be8011ec750b46b9c0c1d",
+    "public_sha256": "e493e1e732806a1c948350813d25ae35dc2edaef063320742cc33274c528f4f7",
+    "code_cells": 16,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/06-analysis/MorphoTrust_Net_Phase06_Statistical_Analysis_and_Manuscript_Evidence.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase06_Statistical_Analysis_and_Manuscript_Evidence.ipynb",
+    "original_sha256": "db78526139491a0c0c70912134e70437b0dd5c2da7636bdad5c7c1f3f321a877",
+    "public_sha256": "6756bec4e0bd4645a39e23c6e0f1f089a9689f2f5a4c95105c31ac24b59b6895",
+    "code_cells": 15,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  },
+  {
+    "path": "notebooks/01C-integrity/MorphoTrust_Net_Phase01C_R3_Semantic_Approval_and_Finalization.ipynb",
+    "source_filename": "MorphoTrust_Net_Phase01C_R3_Semantic_Approval_and_Finalization(1).ipynb",
+    "original_sha256": "3bd9419763411f7fe9cc5493087a15a3896a18e435901297f258b4a36e2dfcbb",
+    "public_sha256": "813b04a97e7897e3ada969c56d3320440be9917a77cf21f30b3fcb4a9d821446",
+    "code_cells": 7,
+    "disposition": "historical source; output cells stripped, private metadata removed"
+  }
+]

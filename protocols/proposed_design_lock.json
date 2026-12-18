@@ -1,0 +1,168 @@
+{
+  "design_sha256": "42b701f03e27100da0bf7a5d85cbe950b2ec987a71e0113193fc9e2f471d8b4e",
+  "spec": {
+    "version": "MorphoTrust-Net_image_only_v1",
+    "phase": "03A_pretraining_design",
+    "baseline_archives_sha256": {
+      "A": "c34f47a36798cf17cf3ed2ff3e4025610ef8c755530ee4abc422e159401625a5",
+      "B": "d0aece20ca203e83385d91a8d8e5144e93aef571eccaa0ef175bdb695e80ad1f",
+      "C": "0efa0d3d4d59e8186400b56bf890649e1818b7fd80a2466892f80675e22b482f"
+    },
+    "frozen_plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+    "baseline_training_protocol_sha256": "cce693d8fe40ee897c72f3eaa7ffdad696dd4ef2b9421005094c131a0649b278",
+    "baseline_evaluation_spec_sha256": "e50a5abbfb3eeb91bfc89a2ab2efd5cc7993d9178cc9c6c64fef343ac0201688",
+    "baseline_calibration_lock_sha256": "23f004e5a1afb000ae2f7ca25d8f0d697edae2af9371ee66faeb58351a7ecf0e",
+    "model_source_filename": "morphotrust_model_v1.py",
+    "model_source_sha256": "1ddb28d29603ddb14dcba4ee61283a31cef3b83ccdc3ea4b87ea723e0a3f891d",
+    "target": {
+      "negative/benign": 0,
+      "abnormal": 1
+    },
+    "full_variant": "full",
+    "seeds": [
+      20261217,
+      20261218,
+      20261219
+    ],
+    "variants": [
+      {
+        "variant": "full",
+        "view": "luminance/Sobel/absolute Laplacian",
+        "gate": "1-JS/log2 (detached)",
+        "alignment_weight": 0.05,
+        "role": "predeclared primary proposal"
+      },
+      {
+        "variant": "visual_only",
+        "view": "none",
+        "gate": "none",
+        "alignment_weight": 0.0,
+        "role": "multiscale visual-only control; fewer parameters"
+      },
+      {
+        "variant": "rgb_twin",
+        "view": "masked RGB",
+        "gate": "1-JS/log2 (detached)",
+        "alignment_weight": 0.05,
+        "role": "matched architecture/capacity control for structural representation"
+      },
+      {
+        "variant": "ungated",
+        "view": "luminance/Sobel/absolute Laplacian",
+        "gate": "1",
+        "alignment_weight": 0.05,
+        "role": "matched capacity isolation of gate"
+      },
+      {
+        "variant": "no_alignment",
+        "view": "luminance/Sobel/absolute Laplacian",
+        "gate": "1-JS/log2 (detached)",
+        "alignment_weight": 0.0,
+        "role": "matched capacity isolation of alignment loss"
+      }
+    ],
+    "expected_training_runs": 15,
+    "model": {
+      "visual_backbone": "torchvision EfficientNet-B0 IMAGENET1K_V1",
+      "weight_sha256": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+      "stage_indices": [
+        3,
+        5,
+        8
+      ],
+      "stage_channels": [
+        40,
+        112,
+        1280
+      ],
+      "project_each": 64,
+      "visual_dim": 192,
+      "structural_view_channels": [
+        "luminance",
+        "normalized Sobel magnitude",
+        "absolute normalized four-neighbor Laplacian"
+      ],
+      "derivative_support": "require complete 3x3 geometric valid region; zero outside; sqrt stabilizer 1e-12",
+      "structure_encoder_channels": [
+        16,
+        32,
+        64,
+        128
+      ],
+      "stride": 2,
+      "structure_dim": 64,
+      "pooling": "valid-area weighted mean",
+      "correction_mlp": [
+        256,
+        64,
+        1
+      ],
+      "residual_bound_logit_units": 2.0,
+      "dropout": 0.2,
+      "gate": "1-normalized JS disagreement (detached)",
+      "fusion": "add bounded gated correction to visual logit difference",
+      "alignment": "weighted mean JS with detached p_visual(true)*p_structure(true)"
+    },
+    "loss": {
+      "fused_ce": 1.0,
+      "visual_aux_ce": 0.25,
+      "structure_aux_ce": 0.25,
+      "alignment": 0.05,
+      "weights": [
+        0.9043367346938775,
+        1.1182965299684542
+      ],
+      "visual_only": "weighted CE only",
+      "no_alignment": "zero alignment coefficient"
+    },
+    "training": {
+      "train_rows": 2127,
+      "validation_rows": 460,
+      "batch_size": 32,
+      "epochs_max": 20,
+      "patience": 5,
+      "optimizer": "AdamW",
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "scheduler": "none",
+      "precision": "FP32",
+      "all_backbone_trainable": true,
+      "augmentation": "paired image/valid mask horizontal/vertical p=.5, rotation uniformly +/-10 degrees; RGB bilinear and mask nearest; fill=0",
+      "normalize_mean": [
+        0.44763608847684383,
+        0.43067931899190487,
+        0.5087993457255428
+      ],
+      "normalize_std": [
+        0.28344634296388155,
+        0.2747151642717048,
+        0.3090298768909282
+      ],
+      "validation_augmentation": false,
+      "seed_policy": "same three seeds, fixed per-epoch seed seed+100003*epoch, shuffled train and ordered validation",
+      "selection": "max validation macro-F1 then min weighted fused CE; earliest epoch on exact tie",
+      "fit_train_only": true,
+      "initialization": "load original verified pretrained B0 per run, initialize all new heads from seed; no Phase02B fine-tuned weights",
+      "require_every_run_before_release": true
+    },
+    "evaluation": {
+      "inherit_locked_spec": "e50a5abbfb3eeb91bfc89a2ab2efd5cc7993d9178cc9c6c64fef343ac0201688",
+      "primary": "external mean raw macro-F1 full vs EfficientNet-B0, paired group bootstrap per 02C",
+      "secondary": "internal metrics, other frozen baselines, ablation contrasts exploratory; no post-test ranking replacement",
+      "calibration": "per-checkpoint scalar T via Phase02C validation-only logit NLL",
+      "standard_score": "max(calibrated p,1-p) from 02C",
+      "exploratory_score": "standard_score * (1-normalized JS disagreement)",
+      "score_thresholds": "validation kth largest scores for coverage 0.9,0.8 with ties retained; freeze both scores in later phase",
+      "test_adjustment": false
+    },
+    "holdout_policy": "No train/val/proposed architecture design sees test pixels or performance. Release only when all 15 proposed/ablation runs, all baseline and proposed checkpoints, and validation calibration/threshold locks are verified.",
+    "provenance": "AI-assisted methodological choices delegated by researcher, targeted evidence only; not an independent human reviewer/approval.",
+    "scope_limits": [
+      "No morphology annotation use or anatomical claim",
+      "No CRIC training",
+      "No established patient-level independence",
+      "No novelty, generalization, clinical accuracy, or superiority established",
+      "No model fitting in 03A; synthetic forward/backward only"
+    ]
+  }
+}

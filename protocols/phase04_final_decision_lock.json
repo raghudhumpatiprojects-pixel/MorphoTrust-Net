@@ -1,0 +1,577 @@
+{
+  "spec": {
+    "version": "MorphoTrust_Phase04_v1",
+    "archive_sha256": {
+      "A": "c34f47a36798cf17cf3ed2ff3e4025610ef8c755530ee4abc422e159401625a5",
+      "B": "d0aece20ca203e83385d91a8d8e5144e93aef571eccaa0ef175bdb695e80ad1f",
+      "C": "0efa0d3d4d59e8186400b56bf890649e1818b7fd80a2466892f80675e22b482f",
+      "D": "63b6d900ecb2e0608cf8c304839870e7c09270ab3d70d44a780eb7d24eb06f5c",
+      "E": "b48689e57e73a6b085343a23e4e05ec0921bab4f5dc6822adf975cce00b71f6a"
+    },
+    "frozen_plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+    "validation_digest": "d91365bc8114743b7b0423ba1e154e727e162f2972edb7febfd5ee7a19da4562",
+    "baseline_training_protocol_sha256": "cce693d8fe40ee897c72f3eaa7ffdad696dd4ef2b9421005094c131a0649b278",
+    "baseline_calibration_lock_sha256": "23f004e5a1afb000ae2f7ca25d8f0d697edae2af9371ee66faeb58351a7ecf0e",
+    "evaluation_spec_sha256": "e50a5abbfb3eeb91bfc89a2ab2efd5cc7993d9178cc9c6c64fef343ac0201688",
+    "proposed_design_sha256": "42b701f03e27100da0bf7a5d85cbe950b2ec987a71e0113193fc9e2f471d8b4e",
+    "proposed_source_sha256": "1ddb28d29603ddb14dcba4ee61283a31cef3b83ccdc3ea4b87ea723e0a3f891d",
+    "proposed_training_protocol_sha256": "ddc4edfaeaf2c0f3b0ab1adb1014b71b91dbbf194cf8af2fc13b497e009eb7d1",
+    "baseline_validation_prediction_sha256": "2fb8e74fdba1a42d7a5b5d2796f3b1be554d7a1df4c2d064c1adad7320682e9c",
+    "proposed_validation_prediction_sha256": "cad7b65b66ab9b620f5e6c2f4c4e095d720f182844df10056fda0582b624fb59",
+    "fit_split": "validation",
+    "fit_domain": "SIPaKMeD",
+    "fit_rows": 460,
+    "baseline_temperature_and_thresholds": "reuse exact 02C lock; no refit",
+    "temperature_fit": {
+      "method": "scalar temperature scaling on logit difference (class 1 minus class 0)",
+      "fit_split": "validation",
+      "fit_domain": "SIPaKMeD",
+      "fit_rows": 460,
+      "objective": "unweighted NLL",
+      "temperature_min": 0.05,
+      "temperature_max": 20.0,
+      "optimizer": "scipy bounded minimization in log T; xatol 1e-10; compare boundaries and T=1",
+      "ece_bins": 15,
+      "ece_definition": "positive class probability, equal width bins, absolute mean p minus fraction abnormal, weighted by bin size",
+      "nll_clip": 1e-12,
+      "external_recalibration": false
+    },
+    "score_definitions": {
+      "standard_confidence": "max(sigmoid(raw_logit_difference/T),1-sigmoid(raw_logit_difference/T))",
+      "disagreement_aware_confidence": "standard_confidence*(1-raw normalized JS of branch predictions); exploratory; two-branch variants only"
+    },
+    "raw_prediction_threshold": 0.5,
+    "nominal_validation_coverages": [
+      0.9,
+      0.8
+    ],
+    "threshold_rule": "k=ceil(c*N), kth descending confidence; keep equal-confidence ties",
+    "risk_coverage": "at equal-confidence blocks; right endpoint step area sum(delta coverage * retained risk)",
+    "mce": "max absolute mean probability minus fraction abnormal among occupied positive-class bins (15 equal width)",
+    "primary_comparison": "external_herlev mean(seed macro_f1) proposed minus EfficientNet-B0; raw probabilities threshold 0.5",
+    "bootstrap": {
+      "unit": "final_leakage_component",
+      "draws": 2000,
+      "seed": 20261220,
+      "method": "paired uniform group resampling with replacement within domain; resample all cells in selected group",
+      "same_draws_across_models_and_seeds": true,
+      "aggregate": "mean per-seed metric within draw; paired difference proposed minus baseline",
+      "interval": "2.5 and 97.5 percentiles; discard degenerate-class draws and count; flag <1900 valid draws",
+      "interpretation": "conditional on observed connected groups and fixed trained models, not patient-level or training-split uncertainty"
+    },
+    "full_variant": "full",
+    "primary_baseline": "efficientnet_b0",
+    "no_model_selection_after_test": true,
+    "no_external_recalibration": true,
+    "heldout_access_in_phase04": false,
+    "no_morphology_or_cric": true,
+    "scope": "AI-assisted research benchmark protocol, not clinical policy or evidence of patient-level independence"
+  },
+  "all_parameters_present": true,
+  "parameters": [
+    {
+      "family": "baseline",
+      "model": "custom_cnn",
+      "seed": 20261217,
+      "best_epoch": 17,
+      "checkpoint_sha256": "f9198d16f66ced438ede3df7b3ad6ca1152dd6fafe33f57f09d4d646001a7614",
+      "temperature": 1.200483543163529,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.653831651077625,
+          "0.8": 0.7683248067221352
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "custom_cnn",
+      "seed": 20261218,
+      "best_epoch": 12,
+      "checkpoint_sha256": "09ef54dacaf0baf3a8a2a4d70e89d73c3d8d4d1541c18749a121d7c20d49e07c",
+      "temperature": 1.02778657909897,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.6522791360181559,
+          "0.8": 0.7750551540108404
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "custom_cnn",
+      "seed": 20261219,
+      "best_epoch": 4,
+      "checkpoint_sha256": "058cddd6556a341bdb369fe4e638ce100e33341357533aee8fc6a0fdeff59de8",
+      "temperature": 1.1514988902713992,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.5991017356135357,
+          "0.8": 0.6713934454514311
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "densenet121",
+      "seed": 20261217,
+      "best_epoch": 5,
+      "checkpoint_sha256": "1f9bcd06642d3dc2c898d90a5106f59a43943b24947389d669a631becf1e2638",
+      "temperature": 0.5712819997176017,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9768619777411214,
+          "0.8": 0.9970015389819483
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "densenet121",
+      "seed": 20261218,
+      "best_epoch": 11,
+      "checkpoint_sha256": "1f1d08a1c2eebf9b347d795aa453d8235944f1ea32a3eabe50db02e8c7dc69b2",
+      "temperature": 1.8246516863998057,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9191456747795335,
+          "0.8": 0.9713867760162096
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "densenet121",
+      "seed": 20261219,
+      "best_epoch": 3,
+      "checkpoint_sha256": "b16ff1a7ad91b91aa72b81f3ffaad7de2695952b8ac48aefff64e1a15057fb04",
+      "temperature": 0.7400981058602042,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9310220694528983,
+          "0.8": 0.9857758559765792
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "efficientnet_b0",
+      "seed": 20261217,
+      "best_epoch": 11,
+      "checkpoint_sha256": "8ea019ce4f95f897f852979507f6f1ec678e949a8582a73a2a49ed43bdd96553",
+      "temperature": 1.074273560125236,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9794983509105608,
+          "0.8": 0.9959869421942837
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "efficientnet_b0",
+      "seed": 20261218,
+      "best_epoch": 11,
+      "checkpoint_sha256": "ce7c58b375574639f6ff4b2816594ec17ddb5fb38871d25b2dfdbfc403d3b592",
+      "temperature": 1.1196049360194456,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9643871214435791,
+          "0.8": 0.995750425933287
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "efficientnet_b0",
+      "seed": 20261219,
+      "best_epoch": 10,
+      "checkpoint_sha256": "d174acdbe4e6dd3050b55f6f75eec42cf497ef07cc5a19a1d1ff5926d2ecc3b5",
+      "temperature": 1.4248302460311055,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9253134380036367,
+          "0.8": 0.9829501889422894
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "mobilenet_v3_large",
+      "seed": 20261217,
+      "best_epoch": 9,
+      "checkpoint_sha256": "d715e375dc826c476ea0b141fd6358168629ee23e93a5f6a790a2e071c63b76a",
+      "temperature": 1.8670107338141115,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9212060019688082,
+          "0.8": 0.9723243788268215
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "mobilenet_v3_large",
+      "seed": 20261218,
+      "best_epoch": 10,
+      "checkpoint_sha256": "68280617b865c3b806fb6188f0975d95101f9da62c95781002382350c68f4124",
+      "temperature": 2.137607856344586,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.8981661797203299,
+          "0.8": 0.9632265908875567
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "mobilenet_v3_large",
+      "seed": 20261219,
+      "best_epoch": 13,
+      "checkpoint_sha256": "d613ec249ce5b3af06d2ccd591b61a483803c9d360f10550e6cdf3e3c478accb",
+      "temperature": 1.377674094911487,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9199750705245378,
+          "0.8": 0.9887816517108126
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "resnet18",
+      "seed": 20261217,
+      "best_epoch": 7,
+      "checkpoint_sha256": "6bebe33d78ca7494e6812da8f3bf7af8608e23201ca9e4df87289a4948becfac",
+      "temperature": 1.625728553265485,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9006623576071238,
+          "0.8": 0.9767679300368055
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "resnet18",
+      "seed": 20261218,
+      "best_epoch": 3,
+      "checkpoint_sha256": "a62b81b7f53871da0866bf6c793989640a492d31aa5db302bac65f2845209a57",
+      "temperature": 0.9362978717392746,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.8526607671214945,
+          "0.8": 0.9554950358168071
+        }
+      }
+    },
+    {
+      "family": "baseline",
+      "model": "resnet18",
+      "seed": 20261219,
+      "best_epoch": 4,
+      "checkpoint_sha256": "90d5a44914cccb8b7a6d1979e4b31821d9177cd2a52aa4045303e170511daab7",
+      "temperature": 1.3694432899278837,
+      "temperature_source": "inherited_02C_lock_no_refit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.8931083214381097,
+          "0.8": 0.9699674811066714
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "full",
+      "seed": 20261217,
+      "best_epoch": 7,
+      "checkpoint_sha256": "592546067bb0a51bfe4e863f555a9d3439965eaf7af919cce1552630fd914d5d",
+      "temperature": 1.3136608822466616,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9579058185594472,
+          "0.8": 0.9856081642942421
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.2546135953309454,
+          "0.8": 0.36750795326252733
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "full",
+      "seed": 20261218,
+      "best_epoch": 3,
+      "checkpoint_sha256": "1e7d06963451a3fdc717c4261229c04823df26e3823704cbb46821795624c7fa",
+      "temperature": 1.0430737867541362,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9429669605326005,
+          "0.8": 0.9795232140285375
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.3123817234891568,
+          "0.8": 0.3918671963657357
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "full",
+      "seed": 20261219,
+      "best_epoch": 4,
+      "checkpoint_sha256": "a6e117a66a58894872a6981a16b76f8485e7b1733a7d56752814bfc8f3b7de95",
+      "temperature": 0.9805140580792623,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9560799763152596,
+          "0.8": 0.9893324382785653
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.32367172454114285,
+          "0.8": 0.4442671014574878
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "no_alignment",
+      "seed": 20261217,
+      "best_epoch": 9,
+      "checkpoint_sha256": "e0c6302935f570869027b44b5f5a9beddf89611133f262b46fe871a22686f9e0",
+      "temperature": 1.0305316209281539,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.958072168921727,
+          "0.8": 0.9891248372764918
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.33936902962274146,
+          "0.8": 0.48233477660727964
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "no_alignment",
+      "seed": 20261218,
+      "best_epoch": 3,
+      "checkpoint_sha256": "7eb2118d93bdfac9cb0233e52c64a3e190c4dfcc264398f0495c75c0b0849de8",
+      "temperature": 1.0802695629188341,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.939593614155944,
+          "0.8": 0.9772210298496393
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.3850878906228426,
+          "0.8": 0.47027464077613584
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "no_alignment",
+      "seed": 20261219,
+      "best_epoch": 7,
+      "checkpoint_sha256": "4659851af6cd4cf8bb68207929488b78cf7d11c389bef383ce1fda3d0f54e0d0",
+      "temperature": 1.3901855820042206,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9444985633414059,
+          "0.8": 0.9845748754003694
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.47458221296914493,
+          "0.8": 0.686499203043282
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "rgb_twin",
+      "seed": 20261217,
+      "best_epoch": 2,
+      "checkpoint_sha256": "ae758cc3cfdfb7343c3d303c25c3f5988fcd3e0cba161c737791a80ce3b439d4",
+      "temperature": 0.9367023316927918,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9258195064421365,
+          "0.8": 0.9726437619211032
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.6308089320536385,
+          "0.8": 0.8450958367938448
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "rgb_twin",
+      "seed": 20261218,
+      "best_epoch": 7,
+      "checkpoint_sha256": "ef511037512c864661dfd18022a5f6c5416251a26414507f90d60c6622bbe7b1",
+      "temperature": 1.3835383200986575,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9196933349008687,
+          "0.8": 0.9704825788799554
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.4135959154941901,
+          "0.8": 0.8254713024256611
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "rgb_twin",
+      "seed": 20261219,
+      "best_epoch": 7,
+      "checkpoint_sha256": "ca045d43a21b540c9385448db6e00d157a53a2c72124a402239b9d7778885ab2",
+      "temperature": 1.2367344395192286,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9340511810981567,
+          "0.8": 0.9869502637735187
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.6398058586257288,
+          "0.8": 0.8677637073849253
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "ungated",
+      "seed": 20261217,
+      "best_epoch": 11,
+      "checkpoint_sha256": "a0d2eac9cad7c89b03e9e1a5f78f9cb6f0095ed1a89a8233dd554e3f5970a7e7",
+      "temperature": 1.172874231302048,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9481963431789109,
+          "0.8": 0.9861013652272994
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.16268603982960703,
+          "0.8": 0.22821361857889025
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "ungated",
+      "seed": 20261218,
+      "best_epoch": 9,
+      "checkpoint_sha256": "14f496c43920e3fb84259972636a05cd223714ab6e9ecef3c40b61ac131bb6fd",
+      "temperature": 1.3152809803874126,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9484483193601476,
+          "0.8": 0.981094691439726
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.3733896077110802,
+          "0.8": 0.4989343048239658
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "ungated",
+      "seed": 20261219,
+      "best_epoch": 4,
+      "checkpoint_sha256": "1bf7e4321069e05ee040fb0000043a0378cbb8e9854f857561e67ba1e69c17ae",
+      "temperature": 1.078546591812212,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9290901545035517,
+          "0.8": 0.9827093330480253
+        },
+        "disagreement_aware_confidence": {
+          "0.9": 0.3747739136135978,
+          "0.8": 0.5226125189081311
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "visual_only",
+      "seed": 20261217,
+      "best_epoch": 3,
+      "checkpoint_sha256": "26650c67c38c482b557518fc7fbae9e37b88d9b679ed64d5fb75ea63a4298277",
+      "temperature": 0.9975147592365698,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.959415001167849,
+          "0.8": 0.9842554829474603
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "visual_only",
+      "seed": 20261218,
+      "best_epoch": 10,
+      "checkpoint_sha256": "0ada0552d0ef7ba9b3401c4f641b18bfb3246a22781369ab1916ce236c91e239",
+      "temperature": 1.2792579337082428,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9652332734912146,
+          "0.8": 0.9871164504528023
+        }
+      }
+    },
+    {
+      "family": "proposed",
+      "model": "visual_only",
+      "seed": 20261219,
+      "best_epoch": 10,
+      "checkpoint_sha256": "663612014d07d01389c3b59ae535f5aa8acde15b16d3499d319fe4253ccab5b2",
+      "temperature": 0.9109487933142162,
+      "temperature_source": "03B_validation_logits_fit",
+      "thresholds": {
+        "standard_confidence": {
+          "0.9": 0.9757201652188292,
+          "0.8": 0.9955288657354403
+        }
+      }
+    }
+  ],
+  "candidate_decision_sha256": "93d763dcf92325ebf3a7cd91ede37e2fcb254bb46aaa08fd2cef56551d5277d7",
+  "all_30_checkpoint_sha256_verified": true,
+  "all_validation_outputs_verified": true,
+  "ready_for_separate_locked_evaluation": true,
+  "held_out_release_authorized_in_phase04": false,
+  "final_decision_lock_sha256": "f419c3c09a2ea1cb544ec5578c11ff6ded36acdb5a7e15354dd177d7f1ca8ad3"
+}

@@ -1,0 +1,87 @@
+{
+  "protocol_sha256": "ddc4edfaeaf2c0f3b0ab1adb1014b71b91dbbf194cf8af2fc13b497e009eb7d1",
+  "config": {
+    "phase": "03B",
+    "implementation": "training_v1",
+    "archive_sha256": {
+      "A": "c34f47a36798cf17cf3ed2ff3e4025610ef8c755530ee4abc422e159401625a5",
+      "B": "d0aece20ca203e83385d91a8d8e5144e93aef571eccaa0ef175bdb695e80ad1f",
+      "C": "0efa0d3d4d59e8186400b56bf890649e1818b7fd80a2466892f80675e22b482f",
+      "D": "63b6d900ecb2e0608cf8c304839870e7c09270ab3d70d44a780eb7d24eb06f5c"
+    },
+    "design_sha256": "42b701f03e27100da0bf7a5d85cbe950b2ec987a71e0113193fc9e2f471d8b4e",
+    "source_sha256": "1ddb28d29603ddb14dcba4ee61283a31cef3b83ccdc3ea4b87ea723e0a3f891d",
+    "frozen_plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+    "baseline_training_protocol_sha256": "cce693d8fe40ee897c72f3eaa7ffdad696dd4ef2b9421005094c131a0649b278",
+    "evaluation_spec_sha256": "e50a5abbfb3eeb91bfc89a2ab2efd5cc7993d9178cc9c6c64fef343ac0201688",
+    "training": {
+      "train_rows": 2127,
+      "validation_rows": 460,
+      "batch_size": 32,
+      "epochs_max": 20,
+      "patience": 5,
+      "optimizer": "AdamW",
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "scheduler": "none",
+      "precision": "FP32",
+      "all_backbone_trainable": true,
+      "augmentation": "paired image/valid mask horizontal/vertical p=.5, rotation uniformly +/-10 degrees; RGB bilinear and mask nearest; fill=0",
+      "normalize_mean": [
+        0.44763608847684383,
+        0.43067931899190487,
+        0.5087993457255428
+      ],
+      "normalize_std": [
+        0.28344634296388155,
+        0.2747151642717048,
+        0.3090298768909282
+      ],
+      "validation_augmentation": false,
+      "seed_policy": "same three seeds, fixed per-epoch seed seed+100003*epoch, shuffled train and ordered validation",
+      "selection": "max validation macro-F1 then min weighted fused CE; earliest epoch on exact tie",
+      "fit_train_only": true,
+      "initialization": "load original verified pretrained B0 per run, initialize all new heads from seed; no Phase02B fine-tuned weights",
+      "require_every_run_before_release": true
+    },
+    "loss": {
+      "fused_ce": 1.0,
+      "visual_aux_ce": 0.25,
+      "structure_aux_ce": 0.25,
+      "alignment": 0.05,
+      "weights": [
+        0.9043367346938775,
+        1.1182965299684542
+      ],
+      "visual_only": "weighted CE only",
+      "no_alignment": "zero alignment coefficient"
+    },
+    "variants": [
+      "full",
+      "visual_only",
+      "rgb_twin",
+      "ungated",
+      "no_alignment"
+    ],
+    "primary_variant": "full",
+    "seeds": [
+      20261217,
+      20261218,
+      20261219
+    ],
+    "labels": {
+      "negative/benign": 0,
+      "abnormal": 1
+    },
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "gpu_type": "Tesla T4",
+    "num_workers": 2,
+    "pretrained_sha256": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+    "determinism": "deterministic algorithms; FP32; TF32 off; epoch seed=seed+100003*epoch; worker RNG from DataLoader generator",
+    "loader": "batch 32, ordered validation, shuffled train, no drop; generator seed+100003*epoch (+31 validation)",
+    "validation_selection": "macro F1 at 0.5 descending then global weighted fused CE ascending; earliest tie",
+    "checkpoint": "atomic epoch generation with SHA sidecar and previous generation retained; best generation separate",
+    "held_out_release_authorized": false
+  }
+}
