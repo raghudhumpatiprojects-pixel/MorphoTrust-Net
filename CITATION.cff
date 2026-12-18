@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the MorphoTrust-Net research software release. Dataset sources require separate citations."
+title: "MorphoTrust-Net: Leakage-aware cervical cytology benchmark experiments"
+type: software
+version: "0.1.0"
+date-released: "2026-12-18"
+authors:
+  - name: "MorphoTrust-Net research contributors"
+license: MIT
+abstract: "Experimental notebooks, frozen image-only structural-fusion model, and aggregate locked evaluation evidence for cervical cytology benchmark classification. No data or weights are redistributed."
+keywords:
+  - cervical cytology
+  - dataset shift
+  - leakage-aware evaluation
+  - uncertainty calibration
+  - selective classification
