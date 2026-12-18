@@ -1,0 +1,23 @@
+{
+  "identified": 2604,
+  "duplicates": 551,
+  "retained": 2053,
+  "high_priority": 252,
+  "review_queue": 40,
+  "adjudicated": 0,
+  "included": 0,
+  "excluded": 0,
+  "pending": 2053,
+  "reviewer_documented_q1": 0,
+  "r2_successful_responses": 527,
+  "r2_failed_responses": 81,
+  "r2_xml": 44,
+  "r2_excerpts": 544,
+  "retry_status": {
+    "deferred": 58,
+    "failed": 23,
+    "ok": 2,
+    "reused_r2": 2
+  },
+  "note": "Retrieval and adjudication audit; not final PRISMA. Quartile evidence is reviewer supplied, not independently verified."
+}
