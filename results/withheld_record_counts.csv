@@ -1,0 +1,6 @@
+dataset,final_protocol_status,records
+CRIC,CRIC_origin_review_pending,11281
+CRIC,cross_domain_quarantine,245
+CRIC,repeated_centre_protocol_hold,8
+Herlev,cross_domain_quarantine,36
+SIPaKMeD,cross_domain_quarantine,1002

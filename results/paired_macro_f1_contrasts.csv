@@ -1,0 +1,19 @@
+split,contrast,comparator_family,comparator,role,cells,groups,draws,bootstrap_seed,point_delta,lower,upper,valid_draws,skipped_draws,low_valid_draw_count
+internal_test,full minus custom_cnn,baseline,custom_cnn,exploratory,460,108,2000,20261220,0.04941527037648589,0.02059568997953702,0.09450447094467103,2000,0,False
+internal_test,full minus resnet18,baseline,resnet18,exploratory,460,108,2000,20261220,0.006642833305564737,-0.005914446116757725,0.022097949457151364,2000,0,False
+internal_test,full minus densenet121,baseline,densenet121,exploratory,460,108,2000,20261220,-1.3731330061106384e-05,-0.009294108285683304,0.009469567814764586,2000,0,False
+internal_test,full minus efficientnet_b0,baseline,efficientnet_b0,secondary,460,108,2000,20261220,-0.0028816612896046903,-0.011936052306685426,0.0057312380602772914,2000,0,False
+internal_test,full minus mobilenet_v3_large,baseline,mobilenet_v3_large,exploratory,460,108,2000,20261220,0.010930277637737684,-0.0012586708026508815,0.027938203818286756,2000,0,False
+internal_test,full minus visual_only,proposed,visual_only,exploratory,460,108,2000,20261220,0.00442217277046882,-0.0035105082688800826,0.01368174442788758,2000,0,False
+internal_test,full minus rgb_twin,proposed,rgb_twin,exploratory,460,108,2000,20261220,0.003613398662135318,-0.003940900980930975,0.013903603119786287,2000,0,False
+internal_test,full minus ungated,proposed,ungated,exploratory,460,108,2000,20261220,0.01093131017277793,-0.00395544117923998,0.0318994601894988,2000,0,False
+internal_test,full minus no_alignment,proposed,no_alignment,exploratory,460,108,2000,20261220,-0.001447995442575789,-0.008541718870388152,0.006079366287107315,2000,0,False
+external_herlev,full minus custom_cnn,baseline,custom_cnn,exploratory,881,521,2000,20261220,0.02804979759034565,-0.021206629808750325,0.0741317902898309,2000,0,False
+external_herlev,full minus resnet18,baseline,resnet18,exploratory,881,521,2000,20261220,-0.09255098122426615,-0.12397063094862087,-0.06317341894325965,2000,0,False
+external_herlev,full minus densenet121,baseline,densenet121,exploratory,881,521,2000,20261220,-0.09005727634320759,-0.11770257640025163,-0.06431039370187437,2000,0,False
+external_herlev,full minus efficientnet_b0,baseline,efficientnet_b0,primary,881,521,2000,20261220,-0.1080977620417846,-0.13969427785243899,-0.07492445426201758,2000,0,False
+external_herlev,full minus mobilenet_v3_large,baseline,mobilenet_v3_large,exploratory,881,521,2000,20261220,-0.03675850676477743,-0.06534938187416159,-0.007150121312384657,2000,0,False
+external_herlev,full minus visual_only,proposed,visual_only,exploratory,881,521,2000,20261220,-0.05777724721228491,-0.08492920570484093,-0.03153859751067449,2000,0,False
+external_herlev,full minus rgb_twin,proposed,rgb_twin,exploratory,881,521,2000,20261220,-0.007801850036267284,-0.026849318212334147,0.010008094822891122,2000,0,False
+external_herlev,full minus ungated,proposed,ungated,exploratory,881,521,2000,20261220,-0.028099685872674512,-0.04614878925643893,-0.011109085469805822,2000,0,False
+external_herlev,full minus no_alignment,proposed,no_alignment,exploratory,881,521,2000,20261220,-0.03783814913089641,-0.05647730238211941,-0.017639194158721814,2000,0,False

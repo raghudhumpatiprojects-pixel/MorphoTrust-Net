@@ -1,0 +1,51 @@
+{
+  "archive_sha256": {
+    "A": "c34f47a36798cf17cf3ed2ff3e4025610ef8c755530ee4abc422e159401625a5",
+    "B": "d0aece20ca203e83385d91a8d8e5144e93aef571eccaa0ef175bdb695e80ad1f",
+    "C": "0efa0d3d4d59e8186400b56bf890649e1818b7fd80a2466892f80675e22b482f",
+    "D": "63b6d900ecb2e0608cf8c304839870e7c09270ab3d70d44a780eb7d24eb06f5c",
+    "E": "b48689e57e73a6b085343a23e4e05ec0921bab4f5dc6822adf975cce00b71f6a",
+    "F": "bf230f79c629d0c6ccb29730455827a559afd35fad09eee71fab63c847f40bfb",
+    "G": "c15b7df005cc8124d26b2ace479603dbc91be43da51902a892ed615787c61f0b",
+    "L": "6567634675d1fe460c439ee3b0825fc1ee99ccd32302edc3c4ac77e10f747d61"
+  },
+  "frozen_plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+  "evaluation_spec_sha256": "e50a5abbfb3eeb91bfc89a2ab2efd5cc7993d9178cc9c6c64fef343ac0201688",
+  "final_decision_lock_sha256": "f419c3c09a2ea1cb544ec5578c11ff6ded36acdb5a7e15354dd177d7f1ca8ad3",
+  "test_access_lock_sha256": "8218c6ff487dadb5bbd5f2abfb984b25ec243cb792e1ded50a0ce236585d37df",
+  "proposed_model_source_sha256": "1ddb28d29603ddb14dcba4ee61283a31cef3b83ccdc3ea4b87ea723e0a3f891d",
+  "training_protocol_sha256": "cce693d8fe40ee897c72f3eaa7ffdad696dd4ef2b9421005094c131a0649b278",
+  "proposed_training_protocol_sha256": "ddc4edfaeaf2c0f3b0ab1adb1014b71b91dbbf194cf8af2fc13b497e009eb7d1",
+  "runtime_record_phase05": {
+    "offline": false,
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "errors": [],
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "gpu": "Tesla T4",
+    "gpu_preflight": true,
+    "all_models_loaded": true
+  },
+  "analysis_environment": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "counts": {
+    "original_cells": 16500,
+    "candidates": 3928,
+    "groups": 1259,
+    "predictions": 40230,
+    "evaluations": 60
+  },
+  "primary_role": "external full-minus-EfficientNet-B0 raw mean seed macro-F1",
+  "no_retraining": true,
+  "no_refitting": true,
+  "no_new_inference": true,
+  "private_file_attestations": "Phase05 records verified; original image/weights not accessed by Phase06",
+  "literature_status": "pending; not publication-ready bibliography"
+}

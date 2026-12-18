@@ -1,0 +1,26 @@
+[
+  {
+    "test": "classification_and_ECE_boundary",
+    "pass": true
+  },
+  {
+    "test": "ties_and_zero_coverage",
+    "pass": true
+  },
+  {
+    "test": "paired_identical_group_bootstrap",
+    "pass": true
+  },
+  {
+    "test": "exact_inherited_counts",
+    "pass": true
+  },
+  {
+    "test": "manuscript_claim_and_figure_integrity",
+    "pass": true
+  },
+  {
+    "test": "cohort_groups_preserved",
+    "pass": true
+  }
+]

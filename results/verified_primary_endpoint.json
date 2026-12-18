@@ -1,0 +1,17 @@
+{
+  "split": "external_herlev",
+  "contrast": "full minus efficientnet_b0",
+  "comparator_family": "baseline",
+  "comparator": "efficientnet_b0",
+  "role": "primary",
+  "cells": 881,
+  "groups": 521,
+  "draws": 2000,
+  "bootstrap_seed": 20261220,
+  "point_delta": -0.1080977620417846,
+  "lower": -0.13969427785243899,
+  "upper": -0.07492445426201758,
+  "valid_draws": 2000,
+  "skipped_draws": 0,
+  "low_valid_draw_count": false
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "test": "bounded_temperature_no_identity_degradation",
+    "pass": true
+  },
+  {
+    "test": "ECE_MCE_probability_endpoints",
+    "pass": true
+  },
+  {
+    "test": "coverage_ties_and_exact_right_endpoint_AURC",
+    "pass": true
+  },
+  {
+    "test": "disagreement_score_order_and_range",
+    "pass": true
+  },
+  {
+    "test": "checksum_and_path_guards",
+    "pass": true
+  },
+  {
+    "test": "validation_only_grid",
+    "pass": true
+  },
+  {
+    "test": "all_frozen_baseline_thresholds_reproduce",
+    "pass": true
+  },
+  {
+    "test": "perfect_classifier_AURC",
+    "pass": true
+  },
+  {
+    "test": "paired_connected_group_bootstrap",
+    "pass": true
+  },
+  {
+    "test": "test_png_permission_digest_and_geometry",
+    "pass": true
+  },
+  {
+    "test": "final_decision_exact_lock",
+    "pass": true
+  },
+  {
+    "test": "zero_coverage_not_fake_zero_risk",
+    "pass": true
+  },
+  {
+    "test": "frozen_thresholds_not_refit_and_classification",
+    "pass": true
+  }
+]

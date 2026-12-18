@@ -1,0 +1,3 @@
+split,abnormal_prevalence,constant_majority_accuracy,constant_majority_macro_f1,role
+internal_test,0.44782608695652176,0.5521739130434783,0.3557422969187675,posthoc descriptive prevalence context; not primary comparison
+external_herlev,0.7298524404086265,0.7298524404086265,0.42191601049868765,posthoc descriptive prevalence context; not primary comparison

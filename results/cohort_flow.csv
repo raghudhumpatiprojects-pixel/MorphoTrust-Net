@@ -1,0 +1,5 @@
+partition,dataset,cells,connected_groups,negative_benign,abnormal
+external_herlev,Herlev,881,521,238,643
+internal_test,SIPaKMeD,460,108,254,206
+train,SIPaKMeD,2127,522,1176,951
+validation,SIPaKMeD,460,108,254,206

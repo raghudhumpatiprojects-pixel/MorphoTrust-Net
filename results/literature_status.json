@@ -1,0 +1,17 @@
+{
+  "phase01a_candidate_records": 2053,
+  "phase01a_high_priority": 252,
+  "phase01a_review_queue": 40,
+  "targeted_prior_art_records": 8,
+  "critical_direct_overlap_records": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "systematic_screening_complete": false,
+  "independent_human_eligibility_adjudication": false,
+  "novelty_established": false,
+  "quartiles_verified_in_this_phase": 0,
+  "conclusion": "test specific method and controls; do not claim first morphology fusion, cross-view disagreement, or uncertainty-aware referral"
+}

@@ -1,0 +1,8 @@
+claim_id,claim,evidence,scope,status
+C1,Image-only 3928 candidates in 1259 connected groups; 16500 original records retained,cohort_flow.csv; canonical_manifest.csv; frozen_split_manifest.csv,verified protocol subset; group IDs not patient IDs,supported
+C2,Full internal macro-F1 97.80%; full external macro-F1 51.11%,classification_summary.csv,three-seed mean; benchmark cell labels,supported
+C3,"External full-minus-EfficientNet-B0 macro-F1 = -10.81 pp (95% CI [-13.97, -7.49])",paired_macro_f1_contrasts.csv; frozen evaluation lock,primary contrast; fixed trained models and observed groups,supported; superiority not demonstrated
+C4,Temperature scaling and fixed referral thresholds do not establish external calibration or safe deployment,calibration_summary.csv; selective_summary.csv,external held-out benchmark; no clinical policy,supported limitation
+C5,Anatomical morphology or patient-independent diagnostic performance,inherited_semantics_review.csv; readiness.json,not established,prohibited claim
+C6,First-ever novel morphology/uncertainty fusion or comprehensive systematic review,literature_readiness.json; targeted_overlap_evidence.csv,"screening incomplete, direct overlap unresolved",prohibited claim
+C7,Study is approved for clinical diagnosis or unrestricted dataset redistribution,inherited_licence_review.csv; inherited_label_mapping_review.csv,"researcher scope decisions only, not legal/ethics or clinical approval",prohibited claim

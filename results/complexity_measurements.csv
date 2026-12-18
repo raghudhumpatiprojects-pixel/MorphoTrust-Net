@@ -1,0 +1,6 @@
+variant,parameters,trainable_parameters,estimated_conv_linear_macs_batch1,fixed_derivative_support_conv_macs_included,synthetic_gpu_latency_median_ms,synthetic_gpu_latency_p95_ms,gpu,scope
+full,4222865,4222865,435228960,1806336,11.698863983154297,12.91659984588623,Tesla T4,synthetic forward; no image I/O; no performance accuracy
+visual_only,4100158,4100158,384626784,0,10.39516830444336,16.773366451263428,Tesla T4,synthetic forward; no image I/O; no performance accuracy
+rgb_twin,4222865,4222865,433422624,0,15.625919818878174,21.986961555480956,Tesla T4,synthetic forward; no image I/O; no performance accuracy
+ungated,4222865,4222865,435228960,1806336,17.355567932128906,18.4909517288208,Tesla T4,synthetic forward; no image I/O; no performance accuracy
+no_alignment,4222865,4222865,435228960,1806336,16.884207725524902,23.343154430389404,Tesla T4,synthetic forward; no image I/O; no performance accuracy
