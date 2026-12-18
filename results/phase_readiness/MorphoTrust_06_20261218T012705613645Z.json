@@ -1,0 +1,41 @@
+{
+  "phase": "06",
+  "created_utc": "2026-12-18T01:27:05.495674+00:00",
+  "experimental_checksum_entries_verified": 383,
+  "literature_checksum_entries_verified": 36,
+  "total_checksum_entries_verified": 419,
+  "canonical_records": 16500,
+  "frozen_candidates": 3928,
+  "frozen_groups": 1259,
+  "locked_predictions_reanalysed": 40230,
+  "metrics_recomputed": 60,
+  "selective_operating_points_recomputed": 168,
+  "paired_bootstrap_contrasts_recomputed": 18,
+  "offline_tests_passed": 6,
+  "offline_tests_total": 6,
+  "primary_external_difference": -0.1080977620417846,
+  "primary_external_ci": [
+    -0.13969427785243899,
+    -0.07492445426201758
+  ],
+  "primary_superiority_demonstrated": false,
+  "model_training_performed": false,
+  "new_image_inference_performed": false,
+  "calibration_refit_performed": false,
+  "threshold_refit_performed": false,
+  "patient_independence_established": false,
+  "morphology_ready": false,
+  "cric_ready": false,
+  "literature_screening_complete": false,
+  "literature_candidates": 2053,
+  "literature_included": 0,
+  "novelty_established": false,
+  "manuscript_evidence_ready": true,
+  "submission_ready": false,
+  "remaining_work": [
+    "documented bibliographic and direct-overlap review",
+    "current publisher scope/template/indexing verification",
+    "author/ethics/licence/data availability wording review",
+    "final manuscript editing"
+  ]
+}

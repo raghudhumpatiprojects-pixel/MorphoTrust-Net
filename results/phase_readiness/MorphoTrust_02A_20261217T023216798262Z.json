@@ -1,0 +1,78 @@
+{
+  "phase": "02A_Preprocessing_and_Leakage_Aware_Splits",
+  "baseline_sha256": "7585db60a37875b7509e3370318a2000ec87b90056dd1528cd62cd799867daac",
+  "plan_sha256": "7252dac73b3d0be5479d6f2618b1b000a40facaeacc83c2ecd0ab77459161840",
+  "original_records_preserved": 16500,
+  "original_columns_preserved": 125,
+  "baseline_checksums_verified": 129,
+  "approved_image_only_candidates": 3928,
+  "candidate_groups_preserved": 1259,
+  "inherited_all_groups_preserved": 1658,
+  "cross_domain_quarantine_preserved": 1283,
+  "all_prior_duplicate_pairs_preserved": 694,
+  "cross_domain_pairs_preserved": 37,
+  "SIPaKMeD_candidates": 3047,
+  "Herlev_external_candidates": 881,
+  "CRIC_pending_records": 11534,
+  "candidate_split_counts": {
+    "train": 2127,
+    "external_herlev": 881,
+    "validation": 460,
+    "internal_test": 460
+  },
+  "candidate_group_counts": {
+    "external_herlev": 521,
+    "internal_test": 108,
+    "train": 522,
+    "validation": 108
+  },
+  "current_verified_preprocessed_candidates": 3928,
+  "unverified_or_failed_candidates": 0,
+  "offline_mode": false,
+  "offline_tests_passed": 8,
+  "offline_tests_total": 8,
+  "preprocessing_leakage_audit_passed": true,
+  "postprocessing_leakage_audit_complete_and_passed": true,
+  "training_only_normalization_available": true,
+  "image_only_preprocessing_and_split_ready": true,
+  "model_training_performed": false,
+  "morphology_ready": false,
+  "CRIC_ready": false,
+  "patient_independence_established": false,
+  "independent_clinical_institutional_or_legal_approval_claimed": false,
+  "label_mappings_inherited": 18,
+  "research_scopes_inherited": 3,
+  "protocol_configuration": {
+    "algorithm": "deterministic_group_joint_stratification_v1",
+    "seed": 20261217,
+    "ratios": {
+      "train": 0.7,
+      "validation": 0.15,
+      "internal_test": 0.15
+    },
+    "size": 224,
+    "color": "RGB",
+    "resample": "LANCZOS",
+    "rounding": "nearest_half_up",
+    "padding_rgb": [
+      0,
+      0,
+      0
+    ],
+    "alignment": "center_floor_left_top",
+    "normalization": "train_only_padded_RGB_div255_population",
+    "target": "negative_benign_vs_abnormal_cytology_benchmark",
+    "pillow_version": "13.0.0"
+  },
+  "limitations": [
+    "Only prior researcher-confirmed image-only protocol candidates are considered.",
+    "Patient and slide identity independence is not established; conservative connected groups are used.",
+    "No duplicate hypothesis or annotation semantic approval is changed.",
+    "CRIC coordinate convention and SIPaKMeD/Herlev morphology remain pending.",
+    "No clinical claim, novelty claim, or performance result is produced.",
+    "Herlev is held entirely external; only its 881 approved, nonquarantined candidates are evaluated in future.",
+    "The candidate count is fixed; missing/corrupt sources block readiness rather than trigger reassignment."
+  ],
+  "blockers": [],
+  "generated_utc": "2026-12-17T02:32:16.498663+00:00"
+}

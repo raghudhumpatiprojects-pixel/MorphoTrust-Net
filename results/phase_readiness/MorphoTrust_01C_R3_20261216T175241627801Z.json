@@ -1,0 +1,14 @@
+{
+  "cells": 16500,
+  "verified_images": 7249,
+  "verified_annotations": 16198,
+  "measured_morphology": 0,
+  "cric_equivalent": true,
+  "training_ready": false,
+  "blockers": [
+    "human approvals",
+    "prediction-time morphology availability",
+    "patient identities and split protocol",
+    "unverified coordinate transforms"
+  ]
+}
